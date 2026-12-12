@@ -93,7 +93,7 @@ Through this project, I learned how to organize a React application into reusabl
 
 ## 👨‍💻 Author
 
-**Jaswanth**
+**Juhika**
 
 GitHub: [@jupiter-netizen](https://github.com/jupiter-netizen)
 
